@@ -1,0 +1,6 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump A,Pump,10.5,1.2,75.0
+Valve B,Valve,0.0,0.5,60.0
+Pump C,Pump,12.0,1.1,80.0
+HeatEx D,Heat Exchanger,5.0,0.9,95.0
+Compressor E,Compressor,8.5,2.0,70.0
