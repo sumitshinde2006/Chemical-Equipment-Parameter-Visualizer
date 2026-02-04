@@ -75,6 +75,14 @@ chemical-equipment-visualizer/
 - **Python 3.8+**
 - **Node.js 14+** (for web frontend)
 
+### Default credentials (dev)
+
+- **Username**: `admin`
+- **Password**: `adminpass`
+
+> These are development credentials created for local testing.  
+> For production or shared deployments, create your own superuser and update the password.
+
 ### 1. Backend Setup
 
 ```bash
